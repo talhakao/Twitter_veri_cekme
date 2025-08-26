@@ -1,0 +1,11 @@
+{
+  "Authorization": "Bearer AAAAAAAAAAAAAAAAAAAAANRILgAAAAAAnNwIzUejRCOuH5E6I8xnZz4puTs%3D1Zv7ttfk8LF81IUq16cHjhLTvJu4FA33AGWWjCpTnA",
+  "x-csrf-token": "5eb91012ccbeb8c0ff405a668bb33dd14c71020571ac0443a30797d9b8aa867112c56c829782fdde7ac0c361fc113b290365940490e4f65d31457dbe339f281bf0b29b27d5dd74eaa4b82e723f345687",
+  "x-twitter-auth-type": "OAuth2Session",
+  "x-twitter-active-user": "yes",
+  "User-Agent": "Mozilla/5.0",
+  "Accept": "*/*",
+  "Accept-Language": "en-US,en;q=0.9",
+  "Referer": "https://x.com/trthaber",
+  "Cookie": ""
+}

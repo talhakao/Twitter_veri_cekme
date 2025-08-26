@@ -1,0 +1,205 @@
+{
+  "cookies": [
+    {
+      "name": "guest_id_marketing",
+      "value": "v1%3A175619844309389035",
+      "domain": ".x.com",
+      "path": "/",
+      "expires": 1790758445.133718,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "guest_id_ads",
+      "value": "v1%3A175619844309389035",
+      "domain": ".x.com",
+      "path": "/",
+      "expires": 1790758445.133645,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "guest_id",
+      "value": "v1%3A175619844309389035",
+      "domain": ".x.com",
+      "path": "/",
+      "expires": 1790758438.834969,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__cf_bm",
+      "value": "ZLRIa8OOpNFG5887M9UOPcouiDEonzlD2heBy2VresA-1756198443-1.0.1.1-z409PwaUgs2_qGgPhRJtQLkTTlAOtLIr._hECMqOvu5OHQhgokSycVgULxkfJb4SbsbxYJ_qJFf67n6WxU0_tajJpchGDXZLFsH3rdKsb7w",
+      "domain": ".x.com",
+      "path": "/",
+      "expires": 1756200238.834993,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "personalization_id",
+      "value": "\"v1_bDqpLKdl0OQPxu40uN45Lw==\"",
+      "domain": ".x.com",
+      "path": "/",
+      "expires": 1790758438.873077,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "gt",
+      "value": "1960264465196241023",
+      "domain": ".x.com",
+      "path": "/",
+      "expires": 1756207438.873116,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__cuid",
+      "value": "eeb7fb354e9047a5ad226318063ee38d",
+      "domain": ".x.com",
+      "path": "/",
+      "expires": 1790758445,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "guest_id_marketing",
+      "value": "v1%3A175619844654104156",
+      "domain": ".twitter.com",
+      "path": "/",
+      "expires": 1790758442.23568,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "guest_id_ads",
+      "value": "v1%3A175619844654104156",
+      "domain": ".twitter.com",
+      "path": "/",
+      "expires": 1790758442.23571,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "personalization_id",
+      "value": "\"v1_XJo+psvbXgfAWAj5zTdGkg==\"",
+      "domain": ".twitter.com",
+      "path": "/",
+      "expires": 1790758442.23573,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "guest_id",
+      "value": "v1%3A175619844654104156",
+      "domain": ".twitter.com",
+      "path": "/",
+      "expires": 1790758442.23574,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__cf_bm",
+      "value": "FrwOz8zDkCS9TKe4DKbKdH_C7f.D1Mzp6TTKU9WnOCU-1756198446-1.0.1.1-s0z5RxFUeW55CCx7LWKlyF0.5sxcaxEKzPmxn2mdmi0__JDTkxAVhMngIwdlBNWcKQndlcW9rYPjt_wsi0icMGUVESbs58hTNW9wbI9gtQY",
+      "domain": ".twitter.com",
+      "path": "/",
+      "expires": 1756200242.235749,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "NID",
+      "value": "525=bTwBkJjESZG5ooy9dNpLISk6RvogpEXd45xBVNt2fi1z8pU516H1uwc8tnTkHKl4KHfw6eTvzg7CSlJ0OkujtTDC-TOi6Wy6aFZHnE5qebbPe1KkqjYeh4j_lulTJxIdc6Kx4SVgWhlir24r9RqmYUZC6GEeODgwq9S7RQoGzRyhMgDrvFjz9Alnpv_JUNWi7A",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1772009643.425749,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "kdt",
+      "value": "ifrX1szM4vOPhpm5LtKjSFELCYcNwoiVbTFiCYHo",
+      "domain": ".x.com",
+      "path": "/",
+      "expires": 1790758444.55394,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "auth_token",
+      "value": "c98ed0225994a6d539a053c325055a95641ed744",
+      "domain": ".x.com",
+      "path": "/",
+      "expires": 1790758444.554067,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ct0",
+      "value": "efcb7b4c2e17d55ba48bb4719dd47ced434478699cde884bb3e7bc79e425fec5e60f43ebb217fb83b6b6a611228409ad04634e7dca2297f1963f27d275d072ca15e3f21f7f6c08757ecccb23a8c4a261",
+      "domain": ".x.com",
+      "path": "/",
+      "expires": 1790758444.863597,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "att",
+      "value": "1-KWoITirMAj2kTCDf5Sd8lL6JE8yOwTDqnZC3qySw",
+      "domain": ".x.com",
+      "path": "/",
+      "expires": 1756284845.109185,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "lang",
+      "value": "tr",
+      "domain": "x.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "twid",
+      "value": "u%3D1863204001443106816",
+      "domain": ".x.com",
+      "path": "/",
+      "expires": 1787734445.133761,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://x.com",
+      "localStorage": [
+        {
+          "name": "__cuid",
+          "value": "eeb7fb354e9047a5ad226318063ee38d"
+        }
+      ]
+    }
+  ]
+}
